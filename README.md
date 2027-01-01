@@ -164,6 +164,7 @@ Structured, queryable knowledge layers ranging from production-ready platforms t
 <tr><td><a href="https://arxiv.org/abs/2602.17913">From Lossy to Verified: A Provenance-Aware Tiered Memory for Agents</a></td><td>Zhu et al.</td><td>2026</td><td>provenance-aware tiered memory</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2501.07278">Lifelong learning of large language model based agents: A roadmap</a></td><td>Zheng et al.</td><td>2026</td><td>lifelong learning roadmap for agents</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2601.05504">Memory Poisoning Attack and Defense on Memory Based LLM-Agents</a></td><td>Sunil et al.</td><td>2026</td><td>memory poisoning attack and defense</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2611.10439">Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction</a></td><td>Wang et al.</td><td>2026</td><td>memory scoping across users and agents</td></tr>
 </tbody></table>
 
 
